@@ -1,1 +1,1 @@
-###, ###, ### ### ### ### ### ### ### ##COMMUNITY EVENTS HAWAII? NEED SOMETHING TO DO?
+###, ###, ### ### ### ### ### ### ###COMMUNITY EVENTS HAWAII? NEED SOMETHING TO DO?
